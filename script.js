@@ -6,7 +6,10 @@ gsap.to("#box1", {
     rotate: 360,
     backgroundColor: "yellow",
     borderRadius: "50%",
-    scale: 2
+    scale: 2,
+    // repeat: 2,
+    repeat: -1, // repeat multiple times
+    yoyo : true, // direction start to end / end to start
 });
 gsap.from("#box2", {
     x: 500,
@@ -18,3 +21,45 @@ gsap.from("#box2", {
     borderRadius: "50%",
     scale: 0.5
 });
+// gsap.from("h1", {
+//     color: "red",
+// });
+// gsap.to("h1", {
+//     color: "red",
+//     duration: 2,
+//     delay: 1,
+//     opacity: 0,
+//     stagger: 1 // Run one by one
+// });
+gsap.from("h1", {
+    duration: 1,
+    delay: 1,
+    opacity: 0,
+    y: 30,
+    stagger: 0.3 // Run one by one
+});
+
+// It's a har way to animate after one by one.
+// gsap.to("#box3", {
+//     x: 500,
+//     rotate: 360,
+//     duration: 1.5,
+//     delay: 1,
+// });
+// gsap.to("#box4", {
+//     x: 500,
+//     scale: 0.8,
+//     borderRadius: "50%",
+//     backgroundColor: 'brown',
+//     duration: 1.5,
+//     delay: 2.5,
+// });
+// gsap.to("#box5", {
+//     x: 500,
+//     borderRadius: "50%",
+//     backgroundColor: 'white',
+//     duration: 1.5,
+//     delay: 4,
+// });
+
+// Timeline is a easier way..
