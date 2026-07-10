@@ -13,6 +13,17 @@ body{
 body{
     background-color: #111;
 }
+#nav{
+    background-color: red;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+#lists{
+    display: flex;
+    gap: 50px;
+}
 #box1{
     width: 100px;
     height: 100px;
@@ -37,4 +48,11 @@ body{
     width: 100px;
     height: 100px;
     background-color: orange;
+}
+p{
+    font-size: 3.5rem;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
 }

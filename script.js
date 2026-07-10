@@ -63,3 +63,44 @@ gsap.from("h1", {
 // });
 
 // Timeline is a easier way..
+
+var tl = gsap.timeline()
+
+tl.to('#box3',{
+    x: 500,
+    rotate: 360,
+    borderRadius: "50%",
+    backgroundColor: 'white',
+    duration: 1.5,
+    delay: 1,
+})
+tl.to('#box4',{
+    x: 500,
+    borderRadius: "50%",
+    backgroundColor: 'brown',
+    duration: 1.5,
+})
+tl.to('#box5',{
+    x: 500,
+    duration: 1.5,
+})
+var tlnav = gsap.timeline()
+tlnav.from('h2',{
+    y: -5,
+    opacity: 0,
+    duration: 1,
+    delay: 0.5
+});
+tlnav.from('h4',{
+    y: -5,
+    opacity: 0,
+    duration: 1,
+    delay: 0.5,
+    stagger: 0.3
+});
+tlnav.from('p',{
+    y: 5,
+    opacity: 0,
+    duration: 0.5,
+    scale: 0.2
+});
