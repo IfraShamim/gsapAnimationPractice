@@ -4,17 +4,28 @@ gsap.from('#page1 #box', {
     duration: 2,
     rotate: 360
 })
-gsap.from('#page2 #box', {
-    scale: 0,
-    delay: 1,
+// gsap.from('#page2 #box', {
+//     scale: 0,
+//     delay: 1,
+//     duration: 2,
+//     rotate: 360,
+//     // scrollTrigger: '#page2 #box'
+//     scrolltrigger: {
+//         trigger: '#page2 #box',
+//         scroller: 'body',
+//         markers: true
+//     },
+// })
+gsap.from("#page2 h1",{
+    opacity: 0,
     duration: 2,
-    rotate: 360,
-    // scrollTrigger: '#page2 #box'
-    scrolltrigger: {
-        trigger: '#page2 #box',
-        scroller: 'body',
-        markers: true
-    },
+    x: 500,
+    scrollTrigger:{
+        trigger: "#page2,h1",
+        scroller:"body",
+        markers: true,
+        start: "top 50%"
+    }
 })
 gsap.from('#page3 #box', {
     scale: 0,
